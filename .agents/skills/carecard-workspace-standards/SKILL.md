@@ -365,7 +365,7 @@ existing TypeScript style.
 
 `app-dashboard` is a Next.js App Router TypeScript app using MUI, React Query,
 `next-intl`, and shared CareCard utilities. It consumes `ms-auth`,
-`ms-institutions`, `ms-messages`, and `ms-user-profiles` through service
+`ms-reviewer`, `ms-messages`, and `ms-user-profiles` through service
 modules.
 
 - Keep backend URL definitions centralized in `src/services/api.routes.ts`.
