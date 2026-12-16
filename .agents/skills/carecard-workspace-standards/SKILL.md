@@ -345,7 +345,7 @@ existing TypeScript style.
   `test/index.test.js`, and Docker-backed PostgreSQL scripts.
 - TypeScript `ms-*` services usually use Jest and `tests/index.test.ts`.
 - `pkg-*` packages usually use Mocha plus TypeScript type tests where present.
-- `app-dashboard` uses Vitest, React Testing Library, mock API tests, and
+- `app-portfolio` uses Vitest, React Testing Library, mock API tests, and
   Selenium for end-to-end flows.
 - For database tests, use existing seed, migration, rollback, and cleanup
   patterns.
@@ -363,7 +363,7 @@ existing TypeScript style.
 
 ## Dashboard Frontend
 
-`app-dashboard` is a Next.js App Router TypeScript app using MUI, React Query,
+`app-portfolio` is a Next.js App Router TypeScript app using MUI, React Query,
 `next-intl`, and shared CareCard utilities. It consumes `ms-auth`,
 `ms-reviewer`, `ms-messages`, and `ms-user-profiles` through service
 modules.
