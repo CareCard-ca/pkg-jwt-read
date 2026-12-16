@@ -28,25 +28,11 @@ When delegation is already authorized, give delegated agents this same startup
 requirement. An agent without automatic skill discovery must open this file
 explicitly; its lack of discovery support is not an exemption.
 
-## Explain the issue and solutions before asking
+## Before asking the user a question
 
-Before every user-facing question, including a clarification, preference,
-approval request, or question presented through a tool, explain:
-
-- the relevant facts and what is uncertain or needs to change;
-- the issue and why the user's answer is needed;
-- the viable solutions or next steps and their practical consequences; and
-- the recommended solution and the reason for that recommendation.
-
-Make the explanation detailed enough for a first-year engineering student to
-understand. Define necessary technical terms and distinguish observed facts
-from assumptions. Explain concrete effects rather than relying on unexplained
-jargon. Do not invent alternatives when only one practical next step exists.
-
-Present the question after the explanation. Resolve discoverable facts through
-appropriate inspection before asking the user to supply them. This requirement
-does not create a reason to ask unnecessary questions or repeat an approval
-already granted for the action.
+Read and follow [CareCard clarification questions](../carecard-clarification-questions/SKILL.md)
+before every user-facing question. Include the full explanation and a concrete
+example in the prompt, then ask for the decision.
 
 ## Keep the working repository visible
 
