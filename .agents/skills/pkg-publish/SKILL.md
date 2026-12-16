@@ -1,6 +1,6 @@
 ---
 name: pkg-publish
-description: 'Use when any pkg-* repository has non-Markdown package changes, including source code, public types, tests, scripts, package metadata, lockfiles, dependency behavior, or validation config, and the CareCard packages must be versioned, published in order with just-in-time package pushes, and propagated to pkg-*, ms-*, and app-dashboard consumers. Do not use for Markdown-only changes.'
+description: 'Use when any pkg-* repository has non-Markdown package changes, including source code, public types, tests, scripts, package metadata, lockfiles, dependency behavior, or validation config, and the CareCard packages must be versioned, published in order with just-in-time package pushes, and propagated to pkg-*, ms-*, and the CareCard applications that use them. Do not use for Markdown-only changes.'
 ---
 
 Non-negotiable root-cause solution rule: Always identify and solve the verified root cause, use the stronger solution, and deliver a correct, durable, production-quality result. Never treat a temporary workaround, resource increase, retry, suppression, bypass, or symptom-only patch as completion. Validate the root-cause fix against the real failing workflow and prove the end state.
@@ -174,10 +174,10 @@ Use exact installs so `package.json` and `package-lock.json` stay aligned:
 npm install <package-name>@<target-version> --save-exact
 ```
 
-## Service And Dashboard Consumers
+## Service And Application Consumers
 
 After all five packages are published, update all `ms-*` repositories and
-`app-dashboard` that declare any `@carecard/*` package dependency. Install the
+all CareCard applications that declare any `@carecard/*` package dependency. Install the
 latest exact target version for every declared CareCard package, run the
 repository's required validation, and commit the dependency updates locally.
 
@@ -193,12 +193,12 @@ For each changed repository:
 - Run every direct script in `.husky`; do not bypass hooks.
 - For package repositories, run the package tests, type checks, and lint/format
   checks required by the hook.
-- For `app-dashboard`, run both `.husky/pre-commit` and `.husky/pre-push` when
+- For each consuming CareCard application, run both `.husky/pre-commit` and `.husky/pre-push` when
   dependencies change.
 
 Finish by verifying that all five packages are published at the same target
 version and every declared `@carecard/*` dependency in `pkg-*`, `ms-*`, and
-`app-dashboard` is pinned to that version.
+every consuming CareCard application is pinned to that version.
 
 ## TDD And Validation
 
