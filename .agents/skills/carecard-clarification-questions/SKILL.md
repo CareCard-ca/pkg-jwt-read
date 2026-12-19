@@ -26,3 +26,15 @@ explanation, example and question together so the prompt makes sense on its own.
 > is approved on June 2. Grouping by arrival counts it in May. Grouping by
 > decision counts it in June. I recommend arrival date because it shows when
 > work reached the team. Which date should determine the reporting month?
+
+## Existing repository isolation contract
+
+Non-negotiable repository isolation rule: Every repository must run its Husky
+hooks and tests using only files, code, fixtures, dependencies, and services
+contained within that repository. Tests and Husky scripts must not import,
+require, read, execute, or otherwise depend on sibling repositories or paths
+outside the repository root. app-e2e-tests is the only exception because
+cross-repository end-to-end testing is its explicit responsibility.
+
+Also apply [$carecard-workspace-standards](../carecard-workspace-standards/SKILL.md)
+for the mandatory TDD and code organization rules.

@@ -392,7 +392,7 @@ Dashboard service and test conventions:
   `src/hooks/useServiceSnackbar.hooks.ts`.
 - Query error snackbars delegate shared message normalization through
   `src/hooks/useErrorSnackbar.hooks.ts`.
-- Profile, settings, notifications, institutions, and user authorization UI
+- Profile, settings, notifications, and user authorization UI
   prefer service snackbar helpers for user-friendly fallback errors, technical
   error filtering, mutation result handling, and duplicate error suppression.
 - Profile page tests assert visible loading, navigation, form, and error behavior through the rendered route. They must not depend on dynamic-import structure or a specific mocking strategy.
